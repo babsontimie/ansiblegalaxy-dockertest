@@ -1,0 +1,8 @@
+---
+- hosts: all
+  remote_user: teeadmin
+  become: true
+  vars:
+    docker_user: teeadmin    
+  roles:
+    - cocof-brussels.docker 
